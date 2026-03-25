@@ -5,6 +5,8 @@
   font-weight: bold;
   list-style-type: none;
   padding: 5px;
+  margin-bottom: 5px;
+  margin-top: 0px;
 }
 
 li {
